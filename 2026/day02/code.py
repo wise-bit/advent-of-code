@@ -51,7 +51,7 @@ def part2(seq):
 if __name__ == "__main__":
   a = []
 
-  with open("input02.txt", "r") as file:
+  with open("in.txt", "r") as file:
     line = file.read().split(sep)
 
   sol1 = part1(line[0])

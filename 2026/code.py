@@ -19,7 +19,7 @@ def part2():
 if __name__ == "__main__":
   a = []
 
-  with open("inputXX.txt", "r") as file:
+  with open("in.txt", "r") as file:
     lines = file.read().split(sep)
 
     for line in lines:

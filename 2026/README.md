@@ -6,7 +6,7 @@
 
 **PICO-8 Solution (animated)**
 
-![Day 1 train animation](./_day1_lua.gif)
+![Day 1 train animation](./day01/_day1_lua.gif)
 
 ## Day 2
 
