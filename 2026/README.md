@@ -7,11 +7,11 @@
 
 **Languages: (so far)**
 - Python (complete): [code.py](./day01/code.py)
-- PICO-8 (Lua) (complete): [attempt2.lua](./day01/day01_attempt2.lua)
+- PICO-8 (Lua) (complete): [attempt2.lua](./day01/attempt2.lua)
 
 ### Special: PICO-8 Solution (animated)
 
-Code availabke at [attempt2.lua](./day01/day01_attempt2.lua)
+Code availabke at [attempt2.lua](./day01/attempt2.lua)
 
 ![Day 1 train animation](./day01/_lua.gif)
 
