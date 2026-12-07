@@ -11,7 +11,7 @@
 
 ### Special: PICO-8 Solution (animated)
 
-Code availabke at [attempt2.lua](./day01/attempt2.lua)
+Code available at [attempt2.lua](./day01/attempt2.lua)
 
 ![Day 1 train animation](./day01/_lua.gif)
 
