@@ -64,3 +64,11 @@ Total length - **137 characters** (code: [codegolf.py](./day02/codegolf.py))
 
 **Languages: (so far)**
 - Python (complete): [code.py](./day07/code.py)
+
+
+## Day 8
+
+**Languages: (so far)**
+- Python (complete): [code.py](./day08/code.py)
+
+Total length - **171 characters** (code: [codegolf.py](./day08/codegolf.py))
